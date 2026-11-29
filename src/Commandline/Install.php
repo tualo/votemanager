@@ -16,6 +16,7 @@ class Install extends CommandLineInstallSQL  implements ICommandline
         'install/ds_class' => 'setup ds_class',
 
         'install/proc/involvement_filter' => 'setup proc involvement_filter',
+        'install/proc/createPWGenRandom' => 'setup proc createPWGenRandom',
 
         'install/ddl/voting_states' => 'setup voting_states',
         'install/ds/voting_states.ds' => 'setup ds voting_states.ds',
@@ -258,9 +259,6 @@ class Install extends CommandLineInstallSQL  implements ICommandline
 
         'install/ddl/wm_auswertungen' => 'setup wm_auswertungen',
         'install/ds/wm_auswertungen.ds' => 'setup ds wm_auswertungen',
-
-        'install/view/view_protokoll_online_erwartet' => 'setup view_protokoll_online_erwartet',
-        'install/ds/view_protokoll_online_erwartet.ds' => 'setup ds view_protokoll_online_erwartet',
 
         'install/view/view_wm_wahlschein_abgewiesene_online' => 'setup view_wm_wahlschein_abgewiesene_online',
         'install/ds/view_wm_wahlschein_abgewiesene_online.ds' => 'setup ds view_wm_wahlschein_abgewiesene_online',

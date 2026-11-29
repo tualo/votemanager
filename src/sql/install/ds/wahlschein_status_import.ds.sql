@@ -1,5 +1,13 @@
 DELIMITER;
 
+insert ignore into ds_addcommands_xtypes (id,name) values ('wm_pwgen_importcmd','Importieren');
+insert ignore into ds_addcommands_xtypes (id,name) values ('wm_wb_importcmd','Importieren');
+insert ignore into ds_addcommands_xtypes (id,name) values ('pwgen_pw_command','Passwortgenerator');
+insert ignore into ds_addcommands_xtypes (id,name) values ('papervote_export_command','ZIP-Export');
+insert ignore into ds_addcommands_xtypes (id,name) values ('papervote_barcode_command','Kandidaten-Barcodes');
+insert ignore into ds_addcommands_xtypes (id,name) values ('wm_wb_importstatuscmd','Statusimport');
+
+
 insert into `ds`
                     (`table_name`)
                     values

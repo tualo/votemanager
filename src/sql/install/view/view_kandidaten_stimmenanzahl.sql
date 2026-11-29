@@ -1,5 +1,5 @@
-DELIMITER / / CREATE
-OR REPLACE FUNCTION `use_kandidaten_stimmenanzahl_type`() RETURNS varchar(20) DETERMINISTIC BEGIN DECLARE res varchar(20);
+DELIMITER // 
+CREATE OR REPLACE FUNCTION `use_kandidaten_stimmenanzahl_type`() RETURNS varchar(20) DETERMINISTIC BEGIN DECLARE res varchar(20);
 
 if @use_kandidaten_stimmenanzahl_type IS NULL THEN
 select
@@ -17,7 +17,9 @@ END IF;
 
 return res;
 
-END / / delimiter;
+END // 
+
+delimiter ;
 
 create
 or replace view `view_kandidaten_stimmenanzahl` as with basedata_szg as (
@@ -241,3 +243,4 @@ select
 from
     predata
     left join finalcheck on predata.use_id = finalcheck.use_id
+;
