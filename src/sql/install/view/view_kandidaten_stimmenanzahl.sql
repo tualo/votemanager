@@ -2,7 +2,7 @@ DELIMITER //
 CREATE OR REPLACE FUNCTION `use_kandidaten_stimmenanzahl_type`() RETURNS varchar(20) DETERMINISTIC 
 BEGIN 
 
-DECLARE res varchar(20)
+DECLARE res varchar(20);
 
 if @use_kandidaten_stimmenanzahl_type IS NULL THEN
 select
