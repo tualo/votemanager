@@ -1049,7 +1049,7 @@ replace INTO `ds_access` (
     )
 VALUES
     (
-        'wahl_auswertung',
+        'wahl_auswertungen',
         'view_beteiligung_stimmzettel',
         1,
         0,
@@ -1069,7 +1069,7 @@ replace INTO `ds_access` (
     )
 VALUES
     (
-        'wahl_auswertung',
+        'wahl_auswertungen',
         'view_beteiligung_stimmzettel_pro_tag',
         1,
         0,
