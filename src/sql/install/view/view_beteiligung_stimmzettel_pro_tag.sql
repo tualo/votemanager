@@ -48,3 +48,9 @@ OR REPLACE VIEW `view_beteiligung_stimmzettel_pro_tag` AS (
     from
         `view_beteiligung_stimmzettel`
 );
+
+call fill_ds('view_beteiligung_stimmzettel_pro_tag');
+call fill_ds('view_beteiligung_stimmzettel');
+
+call fill_ds_column('view_beteiligung_stimmzettel_pro_tag');
+call fill_ds_column('view_beteiligung_stimmzettel');
