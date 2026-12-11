@@ -1038,8 +1038,7 @@ VALUES
         '\'\''
     );
 
-INSERT
-    IGNORE INTO `ds_access` (
+replace INTO `ds_access` (
         `role`,
         `table_name`,
         `read`,
@@ -1059,8 +1058,7 @@ VALUES
         1
     );
 
-INSERT
-    IGNORE INTO `ds_access` (
+replace INTO `ds_access` (
         `role`,
         `table_name`,
         `read`,
