@@ -276,6 +276,8 @@ class Install extends CommandLineInstallSQL  implements ICommandline
         'install/ds/kandidaten_stimmenanzahl_losentscheid_stimmzettel.ds' => 'setup ds kandidaten_stimmenanzahl_losentscheid_stimmzettel',
 
 
+        'install/view/view_blocksystem_status_blocks_wahlscheine' => 'setup view_blocksystem_status_blocks_wahlscheine',
+
         'install/data/erweiterte_ds_rechte' => 'setup erweiterte_ds_rechte',
         'install/ddl/precalc' => 'setup precalc',
 
