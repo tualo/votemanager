@@ -106,7 +106,16 @@ class ConvertWebpScaled extends \Tualo\Office\Basic\RouteWrapper
                         // Bildausschnitt aus Base64-Bild erstellen
                         list($mime, $data) = explode(',', $imagedata);
 
-                        $imageSource = imagecreatefromstring(base64_decode($data));
+                        $decodedData = base64_decode($data);
+                        if ($decodedData === false) {
+                            App::logger('ConvertWebpScaled')->error('Failed to decode base64 image data', ['mime' => $mime, 'bild_id' => $bild['id']]);
+                            throw new \Exception('Failed to decode base64 image data');
+                        }
+                        $imageSource = imagecreatefromstring($decodedData);
+                        if ($imageSource === false) {
+                            App::logger('ConvertWebpScaled')->error('Failed to create image from decoded data', ['mime' => $mime, 'bild_id' => $bild['id']]);
+                            throw new \Exception('Failed to create image from decoded data');
+                        }
 
                         $imgWidth = imagesx($imageSource);
                         $imgHeight = imagesy($imageSource);
